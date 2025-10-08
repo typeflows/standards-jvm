@@ -129,10 +129,10 @@ main() {
     echo "  - Create a GitHub release"
     echo
     print_info "Monitor the progress at:"
-    echo "  https://github.com/$(git config --get remote.origin.url | sed 's|.*/||' | sed 's|\.git||')/actions"
+    echo "  https://github.com/$(git config --get remote.origin.url | sed 's|.*github.com[:/]||' | sed 's|\.git||')/actions"
     echo
     print_info "Package will be available at:"
-    echo "  https://github.com/$(git config --get remote.origin.url | sed 's|.*/||' | sed 's|\.git||')/packages"
+    echo "  https://github.com/$(git config --get remote.origin.url | sed 's|.*github.com[:/]||' | sed 's|\.git||')/packages"
 }
 
 # Run main function
