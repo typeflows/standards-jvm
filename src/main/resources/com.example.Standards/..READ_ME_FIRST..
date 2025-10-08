@@ -1,0 +1,10 @@
+This directory contains some example static resources that can be shared across multiple projects using Typeflows.
+
+By including `com.example.Standards` in your TypeflowsRepo builder in a receiving project,
+the folder structure here will be preserved and the resources will be available in your repo
+when Typeflows is Exported.
+
+This is the most basic way of using Typeflows to share configuration across projects as binary
+packages. Programmatic or composition of the various files is available in more advanced usage.
+
+See https://typeflows.io/docs for more information.

@@ -1,0 +1,9 @@
+# Ignore files
+.idea/
+*.iml
+.gradle
+.kotlin
+build/
+.DS_Store
+classes/
+./CLAUDE.md
