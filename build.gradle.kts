@@ -13,7 +13,7 @@ repositories {
 
 group = System.getenv("GITHUB_REPOSITORY")?.split("/")?.firstOrNull() ?: "com.example"
 
-version = System.getenv("GITHUB_REF") ?: "LOCAL"
+version = System.getenv("GITHUB_REF")?.removePrefix("refs/tags/") ?: "LOCAL"
 
 publishing {
     repositories {
