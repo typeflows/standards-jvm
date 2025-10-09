@@ -12,5 +12,5 @@ import io.typeflows.util.Builder
  * consistency and best practices across projects.
  */
 class Standards : Builder<TypeflowsFSEntry> {
-    override fun build() = TypeflowsResources(Standards::class.java)
+    override fun build() = TypeflowsResources.of(Standards::class.java)
 }
