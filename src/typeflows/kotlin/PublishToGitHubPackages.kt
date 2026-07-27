@@ -5,7 +5,7 @@ import io.typeflows.github.workflow.Permission.Packages
 import io.typeflows.github.workflow.PermissionLevel.Read
 import io.typeflows.github.workflow.PermissionLevel.Write
 import io.typeflows.github.workflow.Permissions
-import io.typeflows.github.workflow.RunsOn
+import io.typeflows.github.workflow.RunsOn.Companion.UBUNTU_LATEST
 import io.typeflows.github.workflow.Secrets
 import io.typeflows.github.workflow.Tag.Companion.All
 import io.typeflows.github.workflow.Workflow
@@ -28,12 +28,12 @@ class PublishToGitHubPackages : Builder<Workflow> {
 
         permissions = Permissions(Contents to Read, Packages to Write)
 
-        jobs += Job("publish", RunsOn.of("ubuntu-latest")) {
+        jobs += Job("publish", UBUNTU_LATEST) {
             steps += Checkout()
 
-            steps += SetupJava.create(Temurin, V21)
+            steps += SetupJava(Temurin, V21)
 
-            steps += SetupGradle() {
+            steps += SetupGradle {
                 description = "Setup Gradle"
             }
 
