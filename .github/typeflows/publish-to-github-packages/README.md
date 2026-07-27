@@ -1,11 +1,11 @@
-# Publish to GitHub Packages (publish-to-github-packages.yml)
+# Publish to GitHub Packages - Publish to GitHub Packages (publish-to-github-packages.yml)
 
 ```mermaid
 %%{init: {"flowchart": {"curve": "basis"}}}%%
 flowchart TD
     push(["📤 push<br/>tags(only: 1)"])
     subgraph publishtogithubpackagesyml["Publish to GitHub Packages"]
-        publishtogithubpackagesyml_metadata[["🔧 Workflow Config<br/>🔐 custom permissions"]]
+        publishtogithubpackagesyml_metadata[["🔧 Workflow Config<br/>📝 Publish to GitHub Packages<br/>🔐 custom permissions"]]
         publishtogithubpackagesyml_publish["publish<br/>🐧 ubuntu-latest"]
     end
     push --> publishtogithubpackagesyml_publish
@@ -39,7 +39,7 @@ flowchart TD
     style action3 fill:#e1f5fe,stroke:#0277bd
     step3 -.-> action3
     step2 --> step3
-    step4["Step 4: Publish to GitHub Packages<br/>💻 bash"]
+    step4["Step 4: Run command<br/>💻 bash"]
     style step4 fill:#f3e5f5,stroke:#7b1fa2
     step3 --> step4
 ```

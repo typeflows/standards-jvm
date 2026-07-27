@@ -33,9 +33,12 @@ class PublishToGitHubPackages : Builder<Workflow> {
 
             steps += SetupJava.create(Temurin, V21)
 
-            steps += SetupGradle("Setup Gradle")
+            steps += SetupGradle() {
+                description = "Setup Gradle"
+            }
 
-            steps += RunCommand("./gradlew publish", "Publish to GitHub Packages") {
+            steps += RunCommand("./gradlew publish") {
+                description = "Publish to GitHub Packages"
                 env["GITHUB_TOKEN"] = Secrets.GITHUB_TOKEN
                 env["GITHUB_ACTOR"] = GitHub.actor
                 env["GITHUB_REPOSITORY"] = GitHub.repository

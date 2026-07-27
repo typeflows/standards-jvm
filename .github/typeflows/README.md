@@ -9,4 +9,4 @@ flowchart LR
 
 ## Workflows
 
-- [Publish to GitHub Packages](./publish-to-github-packages/)
+- [Publish to GitHub Packages - Publish to GitHub Packages](./publish-to-github-packages/)

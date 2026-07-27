@@ -11,5 +11,6 @@ class Typeflows : Builder<TypeflowsRepo> {
 
             files += WorkflowVisualisations(workflows)
         }
+        files += ProjectStandards()
     }
 }
