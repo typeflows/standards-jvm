@@ -5,11 +5,10 @@ import io.typeflows.fs.TypeflowsResources
 import io.typeflows.util.Builder
 
 /**
- * Standard repository project files and directories
+ * Your organisation's standard repository files and directories.
  *
- * This class provides a predefined set of files and directories that
- * conform to the recommended structure for Http4k projects, facilitating
- * consistency and best practices across projects.
+ * Typeflows exports the files in the resources folder of this class into each
+ * repo that includes it, so that every project shares the same standards.
  */
 class Standards : Builder<TypeflowsFSEntry> {
     override fun build() = TypeflowsResources.of(Standards::class.java)

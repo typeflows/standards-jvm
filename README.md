@@ -41,15 +41,18 @@ dependencies {
 
 ## 📁 Customising Standards
 
-The standards files are located in `src/main/resources/org/http4k/Http4kProjectStandards/typeflows/Http4kProjectStandards/`. 
+The standards files are in `src/main/resources/com.example.Standards/`. The `com.example.Standards` class in `src/main/kotlin/com/example/Standards.kt` publishes them. Rename the class and its resource folder together to your organisation's package.
 
-Modify these files to match your organisation's standards:
+The template contains example files for AI coding agents. Replace them with your organisation's standards:
 
-- `.editorconfig` - Editor configuration
-- `.gitignore` - Git ignore patterns  
-- `.java-version` - Java version specification
-- `gradle/` - Gradle wrapper files
+- `AGENTS.md`, `CLAUDE.md` and `GEMINI.md` - Agent instructions
+- `.claude/` - Claude Code agents and commands
+- `.cursor/rules/` - Cursor rules
+- `.github/copilot-instructions.md` - GitHub Copilot instructions
+- `.junie/` - Junie guidelines
 - And any other standard files your projects need
+
+A consuming project adds the files to its repo with `files += Standards()` in its `TypeflowsRepo` builder.
 
 ## 🔄 Release Process
 
@@ -96,9 +99,8 @@ The workflow requires these permissions (automatically granted):
 
 ### Dependencies
 
-The published package includes:
+The published package depends on:
 - `io.typeflows:typeflows-github` - For GitHub integration
-- `io.typeflows:typeflows-github-marketplace` - For GitHub Actions marketplace integration
 
 ## 🔍 Package Discovery
 
